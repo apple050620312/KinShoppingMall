@@ -1,6 +1,6 @@
 # Architecture and source ownership
 
-**Current release: 1.5 / 4098.** The exact APK is `apks/KinShoppingMall_1.5.apk`, the assembled active source is `current/offline_release15.js`, and `current/point_adjust15.js` is assembled against the exact 1.4 APK by `current/assemble_release15.py`. Use `tools/rebuild15.py` for the independent 1.5 rebuild. The 1.3 layer table below is retained as historical architecture context.
+**Current release: 1.6 / 4099.** The exact APK is `apks/KinShoppingMall_1.6.apk`, the assembled active source is `current/offline_release16.js`, and `current/point_makeup16.js` plus `current/core11_release16.js` are assembled against the exact 1.5 APK by `current/assemble_release16.py`. Use `tools/rebuild16.py` for the independent 1.6 rebuild. The 1.3 layer table below is retained as historical architecture context.
 
 ## Layers
 

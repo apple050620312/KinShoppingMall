@@ -1,22 +1,22 @@
 {
   "project": "Kin Shopping Mall / 全家百貨物語 offline preservation",
-  "release": "1.5",
-  "version_name": "208.4077-offline-v1.5.0",
-  "version_code": 4098,
+  "release": "1.6",
+  "version_name": "208.4077-offline-v1.6.0",
+  "version_code": 4099,
   "package": "local.kin.shoppingmall.a11v1",
   "original_package": "com.funnywo.yhstore",
-  "latest_apk": "apks/KinShoppingMall_1.5.apk",
-  "latest_apk_sha256": "ed11594f7bea850a528d7fd1a4734dde35709c5951699422f8adc1369af54c4e",
+  "latest_apk": "apks/KinShoppingMall_1.6.apk",
+  "latest_apk_sha256": "1f14f6ebf597a293ca21ad16fa710333bb3d41ad32b67db7f05826b603826de7",
   "certificate_sha256": "bc229cb5ffaab1d23a9530027d2bce5e2606df3ffd2cc7e1ed6fb0c05e3b81a5",
   "signing_alias": "kin11",
   "signing_key": "signing/kin11.p12",
   "signing_password_file": "signing/signing_password.txt",
-  "source": "current/offline_release15.js",
-  "assembly": "current/assemble_release15.py",
-  "base_apk_version": "1.4",
+  "source": "current/offline_release16.js",
+  "assembly": "current/assemble_release16.py",
+  "base_apk_version": "1.5",
   "native_source": "current/build_dex_beta2.py",
   "native_base_version": "Beta1",
-  "build_command": "python tools/rebuild15.py --tests --output ../KinShoppingMall_1.5_rebuilt.apk",
+  "build_command": "python tools/rebuild16.py --tests --output ../KinShoppingMall_1.6_rebuilt.apk",
   "save_format": "kin-offline-save-1",
   "packed_format": "kin-offline-packed-1",
   "max_wire_bytes": 4194304,
@@ -28,13 +28,15 @@
     "codec": 27,
     "core": 12,
     "native_dex_interpreter": 28,
-    "total": 305,
+    "total": 343,
     "static_route_inventory": 73,
     "android_device_verified": false,
     "fast_forward": 31,
     "resource_store_reward": 17,
     "point_correction": 26,
-    "standalone_negative_save": 1
+    "standalone_negative_save": 1,
+    "missed_point_makeup": 25,
+    "smart_restock": 13
   },
   "policy": [
     "No real billing or remote service dependency",
@@ -56,9 +58,11 @@
     "Fast-forward stops at target-day settlement or insufficient points, cancellation, background, failed transaction; no automatic currency expenditure or structural changes",
     "Uses existing adaptive restock plan and same recorded operations; not an optimal autonomous business manager; no automatic manual actions, ads or reward claims. External snapshot queue may coalesce during fast-forward and final backup catches up after reload.",
     "Resource-store operation-point claim passed Node original-UI and service tests; actual Android touch and device behavior remain unverified",
-    "One-time correction, negative point display, SAF export and 1.4 to 1.5 upgrade are not verified on Android devices"
+    "One-time correction, negative point display, SAF export and 1.4 to 1.5 upgrade are not verified on Android devices",
+    "Missed-point real-date estimate cannot establish actual play days, historical claims, or historical point capacity; it is player-adjustable and not an exact entitlement",
+    "Capacity-filling restock may spend most available cash; native UI, seasonal supplier behavior and fast-forward throughput require device testing"
   ],
-  "release_notes": "RELEASE_1.5.md",
+  "release_notes": "RELEASE_1.6.md",
   "first_charge": {
     "event_id": 0,
     "schedule_id": 1000,
@@ -101,6 +105,22 @@
     "negative_balance": true,
     "backup_key": "kin.offline.point-adjust15.before",
     "receipt": "kinAssist.pointAdjust15",
+    "device_verified": false
+  },
+  "point_makeup": {
+    "mode": "player-confirmed once per save",
+    "estimate_basis": "past real UTC dates from welfare createdDay; excludes current UTC date",
+    "slots_per_estimated_day": 2,
+    "points_per_slot": 40,
+    "historical_claims_available": false,
+    "full_credit_may_exceed_cap": true,
+    "backup_key": "kin.offline.point-makeup16.before",
+    "receipt": "kinAssist.pointMakeup16",
+    "device_verified": false
+  },
+  "smart_restock": {
+    "objective": "maximize affordable units under truck, storage and supplier limits, then redistribute toward historical demand",
+    "applies_to_fast_forward": true,
     "device_verified": false
   }
 }

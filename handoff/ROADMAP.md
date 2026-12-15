@@ -1,6 +1,6 @@
 # Follow-up roadmap (not new changes in this bundle)
 
-The current 1.5 release adds a manual one-time point correction, negative point balances and 12-point daily opening. Actual Android UI/SAF/upgrade validation remains pending. Use 1.5 as the next baseline, preserving prior releases for regression.
+The current 1.6 release adds a player-confirmed real-date estimate for missed points and capacity-filling restocking. Actual Android UI/SAF/upgrade validation remains pending. Use 1.6 as the next baseline, preserving prior releases for regression.
 
 The owner asked to transfer all future development to Codex. No release after 1.3 is authorized solely by this handoff. Preserve existing behavior unless the owner requests an implementation. `RESUME_DEVELOPMENT.md` is the original detailed backlog.
 

@@ -30,3 +30,8 @@ node current/save_tool.js normalize INPUT.json NEW_NORMALIZED.json
 經營點 `point` 可為負數。`kinAssist.pointAdjust15={v:1,count,deducted,day,at}` 記錄玩家手動執行的一次性補扣；`count` 為玩家輸入的離線營業次數、`deducted=count*2`。補扣與紀錄同一次提交；原本資料保留於 `kin.offline.point-adjust15.before`，可在存檔與診斷匯出。若還原到補扣前舊備份，該舊備份自然沒有此紀錄，需自行判斷是否再次執行。
 
 舊版 1.4 及更早版本會拒絕負點數存檔，請勿將負點數 JSON 匯回舊版。1.5 的 `current/save_tool15.js` 可檢查、解包、正規化 1.5 存檔；歷史 `save_tool.js` 保留給舊版。正常點數自然回復仍依原速度逐點回補，負數時不能開新營業日。
+
+## 1.6
+`kinAssist.pointMakeup16={v:1,slots,perSlot,granted,at,basis,policy}` 是玩家確認後一次性補發的紀錄。`slots` 為玩家確認的漏領時段數，`perSlot` 取原版設定 40，`granted=slots*perSlot`；`policy` 表示允許補發總額超過平時上限。補發與紀錄同一次提交；`kin.offline.point-makeup16.before` 保留補發前備份，可由 SAF 匯出。原有 `pointAdjust15` 補扣紀錄獨立保留。
+
+估算使用舊福利 `createdDay` 至目前 UTC 日期之間的完整日期數，不包含當日，並假設每日兩時段。這不是實際登入天數、可領次數或已領紀錄；舊存檔沒有完整歷日資料，玩家可調整時段數。遊戲內天數及快進天數不參與計算。

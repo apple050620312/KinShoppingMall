@@ -85,6 +85,12 @@
       "bytes": 30194039,
       "sha256": "ed11594f7bea850a528d7fd1a4734dde35709c5951699422f8adc1369af54c4e",
       "file": "apks/KinShoppingMall_1.5.apk"
+    },
+    "1.6": {
+      "filename": "KinShoppingMall_1.6.apk",
+      "bytes": 30195827,
+      "sha256": "1f14f6ebf597a293ca21ad16fa710333bb3d41ad32b67db7f05826b603826de7",
+      "file": "apks/KinShoppingMall_1.6.apk"
     }
   }
 }
