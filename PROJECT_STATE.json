@@ -1,22 +1,22 @@
 {
   "project": "Kin Shopping Mall / 全家百貨物語 offline preservation",
-  "release": "1.3",
-  "version_name": "208.4077-offline-v1.3.0",
-  "version_code": 4096,
+  "release": "1.4",
+  "version_name": "208.4077-offline-v1.4.0",
+  "version_code": 4097,
   "package": "local.kin.shoppingmall.a11v1",
   "original_package": "com.funnywo.yhstore",
-  "latest_apk": "apks/KinShoppingMall_1.3.apk",
-  "latest_apk_sha256": "30bbfd87e6beefaf923ee41a441c98da2be2fabec567c10e2b3870d502ce7fa8",
+  "latest_apk": "apks/KinShoppingMall_1.4.apk",
+  "latest_apk_sha256": "b07d1d6064f56940583ae75cff42e9f977dc667ab5039683d019cd864bfbbd24",
   "certificate_sha256": "bc229cb5ffaab1d23a9530027d2bce5e2606df3ffd2cc7e1ed6fb0c05e3b81a5",
   "signing_alias": "kin11",
   "signing_key": "signing/kin11.p12",
   "signing_password_file": "signing/signing_password.txt",
-  "source": "current/offline_release13.js",
-  "assembly": "current/assemble_release13.py",
-  "base_apk_version": "1.2",
+  "source": "current/offline_release14.js",
+  "assembly": "current/assemble_release14.py",
+  "base_apk_version": "1.3",
   "native_source": "current/build_dex_beta2.py",
   "native_base_version": "Beta1",
-  "build_command": "python tools/rebuild.py --tests --output ../KinShoppingMall_1.3_rebuilt.apk",
+  "build_command": "python tools/rebuild14.py --tests --output ../KinShoppingMall_1.4_rebuilt.apk",
   "save_format": "kin-offline-save-1",
   "packed_format": "kin-offline-packed-1",
   "max_wire_bytes": 4194304,
@@ -28,10 +28,11 @@
     "codec": 27,
     "core": 12,
     "native_dex_interpreter": 28,
-    "total": 261,
+    "total": 278,
     "static_route_inventory": 73,
     "android_device_verified": false,
-    "fast_forward": 31
+    "fast_forward": 31,
+    "resource_store_reward": 17
   },
   "policy": [
     "No real billing or remote service dependency",
@@ -51,9 +52,10 @@
     "Full mainline and all server routes not exhaustively tested",
     "Headless fast-forward and closed-store reload validated in JavaScript engine; Android UI, storage quota, foreground throughput and actual native callbacks not device-verified",
     "Fast-forward stops at target-day settlement or insufficient points, cancellation, background, failed transaction; no automatic currency expenditure or structural changes",
-    "Uses existing adaptive restock plan and same recorded operations; not an optimal autonomous business manager; no automatic manual actions, ads or reward claims. External snapshot queue may coalesce during fast-forward and final backup catches up after reload."
+    "Uses existing adaptive restock plan and same recorded operations; not an optimal autonomous business manager; no automatic manual actions, ads or reward claims. External snapshot queue may coalesce during fast-forward and final backup catches up after reload.",
+    "Resource-store operation-point claim passed Node original-UI and service tests; actual Android touch and device behavior remain unverified"
   ],
-  "release_notes": "RELEASE_1.3.md",
+  "release_notes": "RELEASE_1.4.md",
   "first_charge": {
     "event_id": 0,
     "schedule_id": 1000,
@@ -82,5 +84,11 @@
     "cancel_boundary": "completed day",
     "auto_order": "existing Kin11Core adaptive demand, native supplier/cash/truck/storage checks",
     "real_time_rewards_unchanged": true
+  },
+  "resource_store_reward": {
+    "daily_entries": 2,
+    "points_per_entry": 40,
+    "uses_existing_welfare_daily_ledger": true,
+    "android_device_verified": false
   }
 }

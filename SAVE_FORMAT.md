@@ -22,3 +22,6 @@ node current/save_tool.js normalize INPUT.json NEW_NORMALIZED.json
 
 ## 1.3 新增欄位
 `kinAssist.auto13={v:1,holdDay:原版 dayCount}` 代表最後快進已結算的日期，登入時顯示原版閉店畫面；手動開新日會清除 holdDay。舊檔無此欄位正常相容。快進前獨立備份 `kin.offline.auto13.before` 是可校驗的一般或壓縮 JSON，可從存檔與診斷選擇匯出，再正常匯入；它是 App 本機額外備份而非內嵌於每個存檔。每次快進更新此備份，請另存 App 外。手動倍速已移除。
+
+## 1.4
+未新增或刪除存檔欄位；限時經營點沿用 `kinAssist.welfare.daily` 的每日領取紀錄及既有點數欄位，舊存檔不需手動轉換。新匯出存檔的 writer 標示為 1.4，原有結構與校驗規則不變。升級前請另外匯出手機最新 JSON。

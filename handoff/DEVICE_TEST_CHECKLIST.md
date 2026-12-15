@@ -4,9 +4,10 @@ Target: POCO F7, HyperOS / Android 16 (owner environment). Confirm actual OS/bui
 
 | Area | Checks | Baseline status |
 |---|---|---|
-| Install/update | Same package/cert, 1.2 -> 1.3, cold launch, existing app data intact | Pending handset |
+| Install/update | Same package/cert, 1.3 -> 1.4, cold launch, existing app data intact | Pending handset |
 | Startup and UI | Original icon/name, orientation, audio, native shop, assistant, frame rate controls only | Pending handset |
 | First gift | Threshold, native card, mail, both claim orders, old qualifying save, correct items, no duplicate | Pending handset |
+| Resource-store points | Available card is touchable, both original time windows, once per window, full/partial cap, failed write, refresh and reload | Pending handset |
 | Save/SAF | Import/export plain and packed JSON, cancel, invalid file, large file, unknown fields, choose folder, revoke folder, backup rotation and reload | Pending handset |
 | Fast-forward | Closed day and active day, exact target (inclusive), same manual order, points charge once, stop/background/force-stop, failure recovery, export pre-run snapshot, resume normal play | Pending handset |
 | Performance | Different floors/store sizes, long consecutive days, responsiveness, memory/temperature, quota and battery; do not treat Node measurements as phone speed | Pending handset |

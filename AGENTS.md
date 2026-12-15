@@ -4,10 +4,10 @@ These instructions govern the entire extracted project. Maintain a complete priv
 
 ## Start here
 
-1. Read `00_READ_ME_FIRST.md`, `PROJECT_STATE.json`, `RELEASE_1.3.md`, `RESUME_DEVELOPMENT.md`, `SAVE_FORMAT.md`, and `handoff/ARCHITECTURE.md`.
+1. Read `00_READ_ME_FIRST.md`, `PROJECT_STATE.json`, `RELEASE_1.4.md`, `RESUME_DEVELOPMENT.md`, `SAVE_FORMAT.md`, and `handoff/ARCHITECTURE.md`.
 2. On a fresh extraction, run `python tools/check_handoff.py --history` before editing. Read `handoff/VALIDATION.md` and inspect the new baseline log.
-3. Latest release is **1.3**, versionCode **4096**, package `local.kin.shoppingmall.a11v1`, versionName `208.4077-offline-v1.3.0`. The original APK package differs. Treat `apks/KinShoppingMall_1.3.apk` and `current/offline_release13.js` as the current baseline, not the 1.1 reference or historical patches. Verify rather than trust release labels.
-4. Preserve an immutable copy of the extracted baseline. Work on a separate copy and keep every change reviewable. The user has not requested a new game version as part of this handoff.
+3. Latest release is **1.4**, versionCode **4097**, package `local.kin.shoppingmall.a11v1`, versionName `208.4077-offline-v1.4.0`. The original APK package differs. Treat `apks/KinShoppingMall_1.4.apk` and `current/offline_release14.js` as the current baseline. Verify rather than trust release labels.
+4. Preserve an immutable copy of the extracted baseline. Work on a separate copy and keep every change reviewable.
 
 ## Non-negotiable user requirements
 
@@ -23,10 +23,10 @@ These instructions govern the entire extracted project. Maintain a complete priv
 
 ## Source and build discipline
 
-- `current/offline_release13.js` is the assembled active implementation. `auto_release13.js` is the 1.3 module, and `assemble_release13.py` generates it against the exact 1.2 baseline. `first_gift_release11.js`, the core modules and previous release JS remain important regression references. Do not patch an APK only or edit generated JS without keeping its assembly source reproducible.
+- `current/offline_release14.js` is the assembled active implementation; `resource_reward14.js` and `assemble_release14.py` build it from the exact 1.3 APK. `auto_release13.js` is the 1.3 module, and `assemble_release13.py` generates it against the exact 1.2 baseline. `first_gift_release11.js`, the core modules and previous release JS remain important regression references. Do not patch an APK only or edit generated JS without keeping its assembly source reproducible.
 - Use `current/engine/main.min_b522e809.js` and `current/engine/total_config.json` for game mechanics; actual assets reside in the archived APK. Inspect the exact code/config and test representative cases before asserting formulas. The original editable Java/TypeScript project is unavailable.
 - `current/build_dex_beta2.py` reconstructs the native bridge from Beta1 DEX. Do not hand-wave native compatibility. Android SDK apksigner, zipalign and device/ART testing are recommended whenever available; the archived custom signer and interpreter tests are not a substitute for actual Android validation.
-- `tools/rebuild.py` reproduces exactly 1.3; it is NOT a generic future-release builder. It checks archived JS/DEX and compares non-signature entries with the 1.3 reference. New version builders need explicit base/manifest/patch/version checks and an updated assembly chain. See `handoff/RELEASE_WORKFLOW.md`.
+- `tools/rebuild14.py` reproduces exactly 1.4 and `tools/rebuild.py` reproduces exactly 1.3; neither is a generic future-release builder. New version builders need explicit base/manifest/patch/version checks and an updated assembly chain. See `handoff/RELEASE_WORKFLOW.md`.
 - Prefer minimal targeted changes; create tests for new behavior, migration, duplicate actions, failure/rollback, and regression. Re-run baseline tests before claiming a release. Do not weaken assertions to make a release pass.
 - Never print or transmit the key, its password, personal save contents or logs with sensitive data. The owner authorizes publishing project source and verified release APKs to the **public** GitHub repository. Keep complete private backups, personal saves, the original commercial APK and signing material offline. Review every tracked file before pushing; `.gitignore` is only an additional safeguard. Preserve the key in a private backup.
 - For every formal APK version, upload the verified release APK to the corresponding GitHub Release in the public repository, and verify the uploaded asset and its SHA-256. Include release notes and state the actual testing limitations. Do not upload signing material, personal saves, the original commercial APK, or the complete private development backup. Keep the complete development backup separately in private offline storage. Commit and push authorized project changes to GitHub before ending the task.

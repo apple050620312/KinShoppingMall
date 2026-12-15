@@ -1,5 +1,7 @@
 # Architecture and source ownership
 
+**Current release: 1.4 / 4097.** The exact APK is `apks/KinShoppingMall_1.4.apk`, the assembled active source is `current/offline_release14.js`, and `current/resource_reward14.js` is assembled against the exact 1.3 APK by `current/assemble_release14.py`. Use `tools/rebuild14.py` for the independent 1.4 rebuild. The 1.3 layer table below is retained as historical architecture context.
+
 ## Layers
 
 | Layer | Actual location | Role |

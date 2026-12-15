@@ -38,7 +38,7 @@ def main():
         for version in catalog()['versions']:
             restore(version)
             print('PASS exact archived APK:', version)
-    print('PASS private handoff baseline. Run tools/rebuild.py --tests for signing and behavior verification.')
+    print('PASS private handoff baseline. Rebuild and test with:', state['build_command'])
 
 if __name__ == '__main__':
     main()
