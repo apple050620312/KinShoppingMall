@@ -35,3 +35,6 @@ node current/save_tool.js normalize INPUT.json NEW_NORMALIZED.json
 `kinAssist.pointMakeup16={v:1,slots,perSlot,granted,at,basis,policy}` 是玩家確認後一次性補發的紀錄。`slots` 為玩家確認的漏領時段數，`perSlot` 取原版設定 40，`granted=slots*perSlot`；`policy` 表示允許補發總額超過平時上限。補發與紀錄同一次提交；`kin.offline.point-makeup16.before` 保留補發前備份，可由 SAF 匯出。原有 `pointAdjust15` 補扣紀錄獨立保留。
 
 估算使用舊福利 `createdDay` 至目前 UTC 日期之間的完整日期數，不包含當日，並假設每日兩時段。這不是實際登入天數、可領次數或已領紀錄；舊存檔沒有完整歷日資料，玩家可調整時段數。遊戲內天數及快進天數不參與計算。
+
+## 1.7
+未新增存檔欄位。快進將自動員工操作與當日原版結算作為同一交易；若員工將因低心情離職或重播不一致，整日不提交。既有快進前備份 `kin.offline.auto13.before` 保持原有格式及每次快進覆寫規則。它記錄完整遊戲狀態；匯入會回復整份進度，不只還原員工。匯出 writer 標示為 1.7；舊檔、未知欄位與負經營點沿用既有遷移方式。

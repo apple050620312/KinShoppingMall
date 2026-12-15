@@ -1,6 +1,6 @@
 # Architecture and source ownership
 
-**Current release: 1.6 / 4099.** The exact APK is `apks/KinShoppingMall_1.6.apk`, the assembled active source is `current/offline_release16.js`, and `current/point_makeup16.js` plus `current/core11_release16.js` are assembled against the exact 1.5 APK by `current/assemble_release16.py`. Use `tools/rebuild16.py` for the independent 1.6 rebuild. The 1.3 layer table below is retained as historical architecture context.
+**Current release: 1.7 / 4100.** The exact APK is `apks/KinShoppingMall_1.7.apk`, the assembled active source is `current/offline_release17.js`, and `current/staff_guard17.js` is assembled against the exact 1.6 APK by `current/assemble_release17.py`. Use `tools/rebuild17.py` for the independent 1.7 rebuild. The 1.3 layer table below is retained as historical architecture context.
 
 ## Layers
 
@@ -21,6 +21,8 @@
 | Rebuild | `tools/rebuild.py`, `current/assemble_release*.py`, `current/build_release*.py` | Reproducible release assembly and signing |
 
 The runtime APK loads `assets/game/offline.js` (assembled source) and the original compiled game. A normal or simulated day's committed state flows through `dayLifecycleB1` and original `YHLogicContext.runStore`, validated by save deserialization and a storage transaction. The fast-forward is headless, not an accelerated render/timer loop. Real-time expiry/recovery is deliberately not fast-forwarded. `kinAssist.auto13.holdDay` prevents automatic next-day charge on reload. A native document picker receives verified JSON, and the external backup queue is bounded; intermediate daily external snapshots may coalesce.
+
+For 1.7 fast-forward only, `auto17PlanSettlement` previews the unchanged engine while scheduling native staff promotion and salary operations. It respects original eligibility and existing player operations. When operations are generated, `auto17GuardedSettlement` replays the entire day with those operations and compares serialized game results excluding engine class metadata. A low-mood departure, mismatched replay or failure rejects the detached daily transaction; normal manual settlement is unchanged.
 
 ## Modification ownership
 

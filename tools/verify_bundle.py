@@ -10,7 +10,10 @@ def verify(root=ROOT):
         if not line:continue
         h,name=line.split('  ',1);p=(root/name).resolve()
         if not p.is_relative_to(root) or name in entries or len(h)!=64:raise ValueError('Invalid manifest entry '+name)
-        if hashlib.sha256(p.read_bytes()).hexdigest()!=h:raise ValueError('Integrity mismatch '+name)
+        # Some private archived backups exceed several GiB; hash them as a
+        # stream instead of allocating their entire contents in memory.
+        with p.open('rb') as f:actual=hashlib.file_digest(f,'sha256').hexdigest()
+        if actual!=h:raise ValueError('Integrity mismatch '+name)
         entries.add(name);count+=1
     print('PASS archive manifest:',count,'files')
     return count

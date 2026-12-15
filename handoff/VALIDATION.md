@@ -1,5 +1,13 @@
 # Handoff verification (2026-12-15)
 
+## 1.7 update
+
+The exact 1.6 APK and source were independently rebuilt and the complete 1.6 regression runner passed before this change. Version 1.7 was assembled from that exact APK and built with the existing certificate. The builder checked V1/V2 signatures, package and version, CRC, alignment and only the intended manifest and offline JS differences. `tools/test_release17.py` passed the prior suites plus 33 original-engine staff assertions, including an actual low-mood departure, native automatic operations, integer salary thresholds, multiple employees, pending player actions, restricted states, exception cleanup, rollback and a deliberately mismatched replay. Test inputs are disposable copies of a historical fixture, not the owner's current phone save.
+
+The 1.7 work used Windows Python 3.14.6, Node.js 24.18.0, Temurin JDK 21.0.12.1 and cryptography 50.0.2. SDK `apksigner`/`zipalign`, Android emulator/ART and the actual handset were unavailable, so upgrade, UI, SAF, long-run behavior and device performance remain unverified. No current phone save was available; the missing employees cannot be reconstructed or confirmed from these tests.
+
+## Historical 1.3 handoff report
+
 This handoff was assembled from the owner's two uploaded archives. It is a documentation/maintenance packaging update, not a new game build or a game feature change. The released APK and all current baseline source files remain unchanged.
 
 ## Fresh checks performed
