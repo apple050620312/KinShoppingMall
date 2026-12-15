@@ -1,0 +1,15 @@
+# Preserve byte-exact LF source across checkouts.
+*.js text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.html text eol=lf
+*.txt text eol=lf
+*.sha256 text eol=lf
+*.apk binary
+*.dex binary
+*.p12 binary
+*.zip binary
+*.kdelta binary
+current/AndroidManifest.xml binary
+**/AndroidManifest.xml binary
