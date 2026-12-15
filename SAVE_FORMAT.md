@@ -25,3 +25,8 @@ node current/save_tool.js normalize INPUT.json NEW_NORMALIZED.json
 
 ## 1.4
 未新增或刪除存檔欄位；限時經營點沿用 `kinAssist.welfare.daily` 的每日領取紀錄及既有點數欄位，舊存檔不需手動轉換。新匯出存檔的 writer 標示為 1.4，原有結構與校驗規則不變。升級前請另外匯出手機最新 JSON。
+
+## 1.5
+經營點 `point` 可為負數。`kinAssist.pointAdjust15={v:1,count,deducted,day,at}` 記錄玩家手動執行的一次性補扣；`count` 為玩家輸入的離線營業次數、`deducted=count*2`。補扣與紀錄同一次提交；原本資料保留於 `kin.offline.point-adjust15.before`，可在存檔與診斷匯出。若還原到補扣前舊備份，該舊備份自然沒有此紀錄，需自行判斷是否再次執行。
+
+舊版 1.4 及更早版本會拒絕負點數存檔，請勿將負點數 JSON 匯回舊版。1.5 的 `current/save_tool15.js` 可檢查、解包、正規化 1.5 存檔；歷史 `save_tool.js` 保留給舊版。正常點數自然回復仍依原速度逐點回補，負數時不能開新營業日。
