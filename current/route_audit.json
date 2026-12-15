@@ -1,0 +1,367 @@
+[
+  {
+    "path": "game/data/HeadHunterOne",
+    "symbol": "NetHeadHunterDrawOne",
+    "category": "other explicit branch / guarded refusal"
+  },
+  {
+    "path": "game/data/HeadHunterOneFree",
+    "symbol": "NetGetHeadHunterOneFree",
+    "category": "other explicit branch / guarded refusal"
+  },
+  {
+    "path": "game/data/HeadHunterTen",
+    "symbol": "NetHeadHunterDrawTen",
+    "category": "other explicit branch / guarded refusal"
+  },
+  {
+    "path": "game/data/ad_end",
+    "symbol": "NetAdEnd",
+    "category": "local engine / restored welfare branch"
+  },
+  {
+    "path": "game/data/ads",
+    "symbol": "NetGetADInfo",
+    "category": "local engine / restored welfare branch"
+  },
+  {
+    "path": "game/data/bad_result",
+    "symbol": "NetDayLog",
+    "category": "benign local acknowledgement"
+  },
+  {
+    "path": "game/data/buy_vip_card",
+    "symbol": "NetDailyVipCard",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/data/cheat",
+    "symbol": "NetCheat",
+    "category": "unmapped or explicit refusal"
+  },
+  {
+    "path": "game/data/checkin_today",
+    "symbol": "NetLoginGiftReward",
+    "category": "local engine / restored welfare branch"
+  },
+  {
+    "path": "game/data/cost_vip_item",
+    "symbol": "NetADConsume",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/data/daily_get",
+    "symbol": "NetDailyGet",
+    "category": "local engine / restored welfare branch"
+  },
+  {
+    "path": "game/data/day_end",
+    "symbol": "NetDayEnd",
+    "category": "local engine / restored welfare branch"
+  },
+  {
+    "path": "game/data/day_start",
+    "symbol": "NetDayStart",
+    "category": "local engine / restored welfare branch"
+  },
+  {
+    "path": "game/data/delete",
+    "symbol": "NetDeleteArchives",
+    "category": "other explicit branch / guarded refusal"
+  },
+  {
+    "path": "game/data/delete_mail",
+    "symbol": "NetDeleteMails",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/data/exchange_cdk",
+    "symbol": "NetCDKeyReward",
+    "category": "unmapped or explicit refusal"
+  },
+  {
+    "path": "game/data/financial",
+    "symbol": "NetFinancial",
+    "category": "local engine / restored welfare branch"
+  },
+  {
+    "path": "game/data/get",
+    "symbol": "NetGetArchives",
+    "category": "local engine / restored welfare branch"
+  },
+  {
+    "path": "game/data/get_ad_count_reward",
+    "symbol": "NetGetADReward",
+    "category": "local engine / restored welfare branch"
+  },
+  {
+    "path": "game/data/get_mails",
+    "symbol": "NetGetMails",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/data/get_online_time_reward",
+    "symbol": "NetGetOnlineReward",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/data/get_vip_data",
+    "symbol": "NetGetVIPData",
+    "category": "local engine / restored welfare branch"
+  },
+  {
+    "path": "game/data/get_vip_info",
+    "symbol": "NetGetVIPInfo",
+    "category": "local engine / restored welfare branch"
+  },
+  {
+    "path": "game/data/gift_refresh",
+    "symbol": "NetGiftRefresh",
+    "category": "local engine / restored welfare branch"
+  },
+  {
+    "path": "game/data/gift_select",
+    "symbol": "NetGiftSelect",
+    "category": "local engine / restored welfare branch"
+  },
+  {
+    "path": "game/data/guide_record",
+    "symbol": "NetGuideRecord",
+    "category": "other explicit branch / guarded refusal"
+  },
+  {
+    "path": "game/data/head_hunter_state",
+    "symbol": "NetGetHeadHunterState",
+    "category": "other explicit branch / guarded refusal"
+  },
+  {
+    "path": "game/data/head_unlock",
+    "symbol": "NetUnlockHead",
+    "category": "other explicit branch / guarded refusal"
+  },
+  {
+    "path": "game/data/new",
+    "symbol": "NetNewArchives",
+    "category": "other explicit branch / guarded refusal"
+  },
+  {
+    "path": "game/data/one_mafia",
+    "symbol": "NetBattleClerk",
+    "category": "other explicit branch / guarded refusal"
+  },
+  {
+    "path": "game/data/read_mail",
+    "symbol": "NetReadMails",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/data/receive_daily_gift",
+    "symbol": "NetDailyReward",
+    "category": "local engine / restored welfare branch"
+  },
+  {
+    "path": "game/data/receive_mail",
+    "symbol": "NetReceiveMails",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/data/receive_recharge_reward",
+    "symbol": "NetRechargeReward",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/data/receive_vip_day_reward",
+    "symbol": "NetGetVIPDailyReward",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/data/reset",
+    "symbol": "NetReset",
+    "category": "other explicit branch / guarded refusal"
+  },
+  {
+    "path": "game/data/run_ops",
+    "symbol": "NetRunOps",
+    "category": "local engine / restored welfare branch"
+  },
+  {
+    "path": "game/data/set_head",
+    "symbol": "NetChangeHead",
+    "category": "other explicit branch / guarded refusal"
+  },
+  {
+    "path": "game/data/set_name",
+    "symbol": "NetSetName",
+    "category": "other explicit branch / guarded refusal"
+  },
+  {
+    "path": "game/data/set_visitable",
+    "symbol": "NetVisitable",
+    "category": "other explicit branch / guarded refusal"
+  },
+  {
+    "path": "game/data/test_get",
+    "symbol": "",
+    "category": "unmapped or explicit refusal"
+  },
+  {
+    "path": "game/data/uploadClerk",
+    "symbol": "NetUploadClerk",
+    "category": "benign local acknowledgement"
+  },
+  {
+    "path": "game/data/vip_gift",
+    "symbol": "NetVIPGift",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/data/vip_store_buy",
+    "symbol": "NetMallPropBuy",
+    "category": "other explicit branch / guarded refusal"
+  },
+  {
+    "path": "game/data/vip_store_get",
+    "symbol": "NetMallProp",
+    "category": "empty/local read response"
+  },
+  {
+    "path": "game/friend/apply",
+    "symbol": "NetFriendApply",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/friend/apply_confirm",
+    "symbol": "NetFriendConfirm",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/friend/apply_get",
+    "symbol": "NetFriendGetApply",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/friend/delete",
+    "symbol": "NetFriendDelete",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/friend/do",
+    "symbol": "NetSendInteraction",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/friend/get",
+    "symbol": "NetFriendGet",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/friend/recommend",
+    "symbol": "NetFriendRecommend",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/friend/search",
+    "symbol": "NetFriendSearch",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/friend/securityClerks",
+    "symbol": "NetFriendClerk",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/pvp/challenge",
+    "symbol": "NetPVPChallenge",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/pvp/get_rivals",
+    "symbol": "NetPVPGetRivals",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/pvp/get_team",
+    "symbol": "",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/pvp/info",
+    "symbol": "",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/pvp/rank",
+    "symbol": "NetPVPGetRank",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/pvp/receive_season_reward",
+    "symbol": "NetPVPSeasonReward",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/pvp/receive_win_reward",
+    "symbol": "NetPVPReceiveReward",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/pvp/record_get",
+    "symbol": "NetPVPGetRecord",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/pvp/record_list",
+    "symbol": "NetPVPGetRecordList",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/pvp/set_team",
+    "symbol": "NetPVPSetSingleTeam",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/pvp/store_buy",
+    "symbol": "NetPVPShopBuy",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/pvp/store_get",
+    "symbol": "NetPVPShopGet",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/pvp/store_refresh",
+    "symbol": "NetPVPShopRefresh",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/pvp/supplier_add_exp",
+    "symbol": "NetAddSupplierExp",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/pvp/supplier_sign",
+    "symbol": "NetSighSuperGood",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/pvp/unlock_team",
+    "symbol": "NetPVPUnlockTeam",
+    "category": "local simulation branch (may explicitly refuse)"
+  },
+  {
+    "path": "game/reply_get",
+    "symbol": "NetReplyGet",
+    "category": "empty/local read response"
+  },
+  {
+    "path": "game/reply_read",
+    "symbol": "NetReplyRead",
+    "category": "benign local acknowledgement"
+  },
+  {
+    "path": "game/report",
+    "symbol": "NetReport",
+    "category": "benign local acknowledgement"
+  }
+]

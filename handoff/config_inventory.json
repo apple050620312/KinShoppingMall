@@ -1,0 +1,890 @@
+{
+  "source": "current/engine/total_config.json",
+  "tables": {
+    "Sheet1": {
+      "type": "list",
+      "count": 37
+    },
+    "a+trainsBase": {
+      "type": "list",
+      "count": 1
+    },
+    "achievement": {
+      "type": "list",
+      "count": 71
+    },
+    "actionFeedback": {
+      "type": "list",
+      "count": 62
+    },
+    "adCountReward": {
+      "type": "list",
+      "count": 12
+    },
+    "adReward": {
+      "type": "list",
+      "count": 12
+    },
+    "ad_config": {
+      "type": "list",
+      "count": 76
+    },
+    "ad_platform_config": {
+      "type": "list",
+      "count": 21
+    },
+    "bank": {
+      "type": "list",
+      "count": 2
+    },
+    "baseViewConfig": {
+      "type": "list",
+      "count": 1
+    },
+    "battle_config": {
+      "type": "list",
+      "count": 1
+    },
+    "case": {
+      "type": "list",
+      "count": 62
+    },
+    "caseGuide": {
+      "type": "list",
+      "count": 64
+    },
+    "cityConfig": {
+      "type": "list",
+      "count": 4
+    },
+    "cityTaskConfig": {
+      "type": "list",
+      "count": 72
+    },
+    "clerkAction": {
+      "type": "list",
+      "count": 15
+    },
+    "clerkAttrib": {
+      "type": "list",
+      "count": 27
+    },
+    "clerkCertificate": {
+      "type": "list",
+      "count": 12
+    },
+    "clerkCertificateBase": {
+      "type": "list",
+      "count": 11
+    },
+    "clerkCertificateType": {
+      "type": "list",
+      "count": 4
+    },
+    "clerkEdu": {
+      "type": "list",
+      "count": 24
+    },
+    "clerkInit": {
+      "type": "list",
+      "count": 3
+    },
+    "clerkLvInfo": {
+      "type": "list",
+      "count": 6
+    },
+    "clerkParam": {
+      "type": "list",
+      "count": 59
+    },
+    "clerkPotential": {
+      "type": "list",
+      "count": 15
+    },
+    "clerkSPInfo": {
+      "type": "list",
+      "count": 28
+    },
+    "clerkSkillEffect": {
+      "type": "list",
+      "count": 80
+    },
+    "clerkSkillMutex": {
+      "type": "list",
+      "count": 50
+    },
+    "clerkSkills": {
+      "type": "list",
+      "count": 137
+    },
+    "clerkSkin": {
+      "type": "list",
+      "count": 5
+    },
+    "condition": {
+      "type": "list",
+      "count": 371
+    },
+    "coordinateConfig": {
+      "type": "list",
+      "count": 3
+    },
+    "dailyBase": {
+      "type": "list",
+      "count": 10
+    },
+    "dailyConfig": {
+      "type": "list",
+      "count": 2
+    },
+    "dailyGift": {
+      "type": "list",
+      "count": 97
+    },
+    "dailyGiftRefresh": {
+      "type": "list",
+      "count": 5
+    },
+    "dailyGiftSelect": {
+      "type": "list",
+      "count": 6
+    },
+    "dailyTask": {
+      "type": "list",
+      "count": 17
+    },
+    "daily_checkin": {
+      "type": "list",
+      "count": 7
+    },
+    "diamondProp": {
+      "type": "list",
+      "count": 3
+    },
+    "diamondStore": {
+      "type": "list",
+      "count": 14
+    },
+    "emergencyEvent": {
+      "type": "list",
+      "count": 25
+    },
+    "enemy": {
+      "type": "list",
+      "count": 12
+    },
+    "eventsConfig": {
+      "type": "list",
+      "count": 30
+    },
+    "eventsDef": {
+      "type": "list",
+      "count": 7
+    },
+    "eventsGo": {
+      "type": "list",
+      "count": 7
+    },
+    "festival": {
+      "type": "list",
+      "count": 2
+    },
+    "files": {
+      "type": "dict",
+      "count": 204
+    },
+    "floor": {
+      "type": "list",
+      "count": 12
+    },
+    "gameConfig": {
+      "type": "list",
+      "count": 117
+    },
+    "gameTip": {
+      "type": "list",
+      "count": 26
+    },
+    "goods": {
+      "type": "list",
+      "count": 142
+    },
+    "goodsCombo": {
+      "type": "list",
+      "count": 176
+    },
+    "guide": {
+      "type": "list",
+      "count": 517
+    },
+    "head": {
+      "type": "list",
+      "count": 79
+    },
+    "headHunterClerk": {
+      "type": "list",
+      "count": 15
+    },
+    "headHunterCtrl": {
+      "type": "list",
+      "count": 14
+    },
+    "headHunterItem": {
+      "type": "list",
+      "count": 60
+    },
+    "init_config": {
+      "type": "list",
+      "count": 2
+    },
+    "inspectBaseConfig": {
+      "type": "list",
+      "count": 10
+    },
+    "inspectRewardConfig": {
+      "type": "list",
+      "count": 25
+    },
+    "inspectTaskConfig": {
+      "type": "list",
+      "count": 31
+    },
+    "interactionBase": {
+      "type": "list",
+      "count": 20
+    },
+    "interactionConfig": {
+      "type": "list",
+      "count": 5
+    },
+    "interactionTypeConfig": {
+      "type": "list",
+      "count": 5
+    },
+    "item": {
+      "type": "list",
+      "count": 173
+    },
+    "itemCornConfig": {
+      "type": "list",
+      "count": 2
+    },
+    "itemRecycle": {
+      "type": "list",
+      "count": 110
+    },
+    "itemSkillLock": {
+      "type": "list",
+      "count": 4
+    },
+    "lan_in_res": {
+      "type": "list",
+      "count": 2665
+    },
+    "language": {
+      "type": "list",
+      "count": 513
+    },
+    "language-en": {
+      "type": "list",
+      "count": 513
+    },
+    "language-hk": {
+      "type": "list",
+      "count": 513
+    },
+    "language-id": {
+      "type": "list",
+      "count": 513
+    },
+    "language_case_desc": {
+      "type": "list",
+      "count": 94
+    },
+    "language_case_desc-en": {
+      "type": "list",
+      "count": 94
+    },
+    "language_case_desc-hk": {
+      "type": "list",
+      "count": 94
+    },
+    "language_case_desc-id": {
+      "type": "list",
+      "count": 94
+    },
+    "language_case_name": {
+      "type": "list",
+      "count": 105
+    },
+    "language_case_name-en": {
+      "type": "list",
+      "count": 105
+    },
+    "language_case_name-hk": {
+      "type": "list",
+      "count": 105
+    },
+    "language_case_name-id": {
+      "type": "list",
+      "count": 105
+    },
+    "language_cert_em_news": {
+      "type": "list",
+      "count": 422
+    },
+    "language_cert_em_news-en": {
+      "type": "list",
+      "count": 422
+    },
+    "language_cert_em_news-hk": {
+      "type": "list",
+      "count": 422
+    },
+    "language_cert_em_news-id": {
+      "type": "list",
+      "count": 422
+    },
+    "language_city_desc": {
+      "type": "list",
+      "count": 81
+    },
+    "language_city_desc-en": {
+      "type": "list",
+      "count": 81
+    },
+    "language_city_desc-hk": {
+      "type": "list",
+      "count": 81
+    },
+    "language_city_desc-id": {
+      "type": "list",
+      "count": 81
+    },
+    "language_clerk": {
+      "type": "list",
+      "count": 490
+    },
+    "language_clerk-en": {
+      "type": "list",
+      "count": 490
+    },
+    "language_clerk-hk": {
+      "type": "list",
+      "count": 490
+    },
+    "language_clerk-id": {
+      "type": "list",
+      "count": 490
+    },
+    "language_condition_desc": {
+      "type": "list",
+      "count": 294
+    },
+    "language_condition_desc-en": {
+      "type": "list",
+      "count": 294
+    },
+    "language_condition_desc-hk": {
+      "type": "list",
+      "count": 294
+    },
+    "language_condition_desc-id": {
+      "type": "list",
+      "count": 294
+    },
+    "language_condition_main_desc": {
+      "type": "list",
+      "count": 114
+    },
+    "language_condition_main_desc-en": {
+      "type": "list",
+      "count": 114
+    },
+    "language_condition_main_desc-hk": {
+      "type": "list",
+      "count": 114
+    },
+    "language_condition_main_desc-id": {
+      "type": "list",
+      "count": 114
+    },
+    "language_goods_name": {
+      "type": "list",
+      "count": 142
+    },
+    "language_goods_name-en": {
+      "type": "list",
+      "count": 142
+    },
+    "language_goods_name-hk": {
+      "type": "list",
+      "count": 142
+    },
+    "language_goods_name-id": {
+      "type": "list",
+      "count": 142
+    },
+    "language_guide": {
+      "type": "list",
+      "count": 1034
+    },
+    "language_guide-en": {
+      "type": "list",
+      "count": 1034
+    },
+    "language_guide-hk": {
+      "type": "list",
+      "count": 1034
+    },
+    "language_guide-id": {
+      "type": "list",
+      "count": 1034
+    },
+    "language_headHunter": {
+      "type": "list",
+      "count": 41
+    },
+    "language_headHunter-en": {
+      "type": "list",
+      "count": 41
+    },
+    "language_headHunter-hk": {
+      "type": "list",
+      "count": 41
+    },
+    "language_headHunter-id": {
+      "type": "list",
+      "count": 41
+    },
+    "language_item_tip": {
+      "type": "list",
+      "count": 883
+    },
+    "language_item_tip-en": {
+      "type": "list",
+      "count": 883
+    },
+    "language_item_tip-hk": {
+      "type": "list",
+      "count": 883
+    },
+    "language_item_tip-id": {
+      "type": "list",
+      "count": 883
+    },
+    "language_names": {
+      "type": "list",
+      "count": 731
+    },
+    "language_names-en": {
+      "type": "list",
+      "count": 731
+    },
+    "language_names-hk": {
+      "type": "list",
+      "count": 731
+    },
+    "language_names-id": {
+      "type": "list",
+      "count": 731
+    },
+    "language_net_error": {
+      "type": "list",
+      "count": 100
+    },
+    "language_net_error-en": {
+      "type": "list",
+      "count": 100
+    },
+    "language_net_error-hk": {
+      "type": "list",
+      "count": 100
+    },
+    "language_net_error-id": {
+      "type": "list",
+      "count": 100
+    },
+    "language_prop_supplier": {
+      "type": "list",
+      "count": 74
+    },
+    "language_prop_supplier-en": {
+      "type": "list",
+      "count": 74
+    },
+    "language_prop_supplier-hk": {
+      "type": "list",
+      "count": 74
+    },
+    "language_prop_supplier-id": {
+      "type": "list",
+      "count": 74
+    },
+    "language_train": {
+      "type": "list",
+      "count": 127
+    },
+    "language_train-en": {
+      "type": "list",
+      "count": 127
+    },
+    "language_train-hk": {
+      "type": "list",
+      "count": 127
+    },
+    "language_train-id": {
+      "type": "list",
+      "count": 127
+    },
+    "language_train_event_dialog": {
+      "type": "list",
+      "count": 1031
+    },
+    "language_train_event_dialog-en": {
+      "type": "list",
+      "count": 1031
+    },
+    "language_train_event_dialog-hk": {
+      "type": "list",
+      "count": 1031
+    },
+    "language_train_event_dialog-id": {
+      "type": "list",
+      "count": 1031
+    },
+    "language_visitor_desc": {
+      "type": "list",
+      "count": 84
+    },
+    "language_visitor_desc-en": {
+      "type": "list",
+      "count": 84
+    },
+    "language_visitor_desc-hk": {
+      "type": "list",
+      "count": 84
+    },
+    "language_visitor_desc-id": {
+      "type": "list",
+      "count": 84
+    },
+    "language_visitor_name": {
+      "type": "list",
+      "count": 95
+    },
+    "language_visitor_name-en": {
+      "type": "list",
+      "count": 95
+    },
+    "language_visitor_name-hk": {
+      "type": "list",
+      "count": 95
+    },
+    "language_visitor_name-id": {
+      "type": "list",
+      "count": 95
+    },
+    "lvRange": {
+      "type": "list",
+      "count": 293
+    },
+    "lvRange2": {
+      "type": "list",
+      "count": 191
+    },
+    "mafia_boy": {
+      "type": "list",
+      "count": 45
+    },
+    "mainTask": {
+      "type": "list",
+      "count": 53
+    },
+    "mainTaskRedDot": {
+      "type": "list",
+      "count": 20
+    },
+    "marketMode": {
+      "type": "list",
+      "count": 4
+    },
+    "names": {
+      "type": "list",
+      "count": 994
+    },
+    "newspaper_effects": {
+      "type": "list",
+      "count": 36
+    },
+    "newspaper_event": {
+      "type": "list",
+      "count": 23
+    },
+    "newspaper_info": {
+      "type": "list",
+      "count": 2
+    },
+    "npc": {
+      "type": "list",
+      "count": 18
+    },
+    "onlineGift": {
+      "type": "list",
+      "count": 1
+    },
+    "openMap": {
+      "type": "list",
+      "count": 54
+    },
+    "platform_config": {
+      "type": "list",
+      "count": 44
+    },
+    "praiseAffect": {
+      "type": "list",
+      "count": 46
+    },
+    "pvpBase": {
+      "type": "list",
+      "count": 48
+    },
+    "pvpGroup": {
+      "type": "list",
+      "count": 6
+    },
+    "pvpMap": {
+      "type": "list",
+      "count": 5
+    },
+    "pvpReward": {
+      "type": "list",
+      "count": 12
+    },
+    "pvpRobot": {
+      "type": "list",
+      "count": 22
+    },
+    "pvpSeason": {
+      "type": "list",
+      "count": 84
+    },
+    "pvpSeasonReward": {
+      "type": "list",
+      "count": 15
+    },
+    "pvpStoreBase": {
+      "type": "list",
+      "count": 3
+    },
+    "pvpStoreGoods": {
+      "type": "list",
+      "count": 39
+    },
+    "pvpTeamUnlock": {
+      "type": "list",
+      "count": 5
+    },
+    "rechargeReward": {
+      "type": "list",
+      "count": 3
+    },
+    "region": {
+      "type": "list",
+      "count": 4
+    },
+    "role_dialogue_config": {
+      "type": "list",
+      "count": 30
+    },
+    "salesBase": {
+      "type": "list",
+      "count": 3
+    },
+    "securityBase": {
+      "type": "list",
+      "count": 16
+    },
+    "securityRange": {
+      "type": "list",
+      "count": 120
+    },
+    "spClkerInit": {
+      "type": "list",
+      "count": 5
+    },
+    "storeLevel": {
+      "type": "list",
+      "count": 22
+    },
+    "storeLevelCondition": {
+      "type": "list",
+      "count": 25
+    },
+    "storeName": {
+      "type": "list",
+      "count": 2250
+    },
+    "trainMapConfig_0": {
+      "type": "list",
+      "count": 5000
+    },
+    "trainMapConfig_1": {
+      "type": "list",
+      "count": 5000
+    },
+    "trainMapConfig_2": {
+      "type": "list",
+      "count": 5000
+    },
+    "trainMapConfig_3": {
+      "type": "list",
+      "count": 5000
+    },
+    "trainsBase": {
+      "type": "list",
+      "count": 22
+    },
+    "trainsBudget": {
+      "type": "list",
+      "count": 5
+    },
+    "trainsDestination": {
+      "type": "list",
+      "count": 5
+    },
+    "trainsDice": {
+      "type": "list",
+      "count": 4
+    },
+    "trainsEvent": {
+      "type": "list",
+      "count": 97
+    },
+    "trainsEventGroup": {
+      "type": "list",
+      "count": 5
+    },
+    "trainsEventOption": {
+      "type": "list",
+      "count": 313
+    },
+    "trainsGoods": {
+      "type": "list",
+      "count": 592
+    },
+    "trainsReward": {
+      "type": "list",
+      "count": 242
+    },
+    "trainsStation": {
+      "type": "list",
+      "count": 4
+    },
+    "trainsTeamMood": {
+      "type": "list",
+      "count": 7
+    },
+    "truck": {
+      "type": "list",
+      "count": 12
+    },
+    "truckBase": {
+      "type": "list",
+      "count": 10
+    },
+    "truckReform": {
+      "type": "list",
+      "count": 46
+    },
+    "truckStartTime": {
+      "type": "list",
+      "count": 44
+    },
+    "vipBox": {
+      "type": "list",
+      "count": 11
+    },
+    "vipCard": {
+      "type": "list",
+      "count": 4
+    },
+    "vipStore": {
+      "type": "list",
+      "count": 76
+    },
+    "visitor": {
+      "type": "list",
+      "count": 132
+    },
+    "visitorRate": {
+      "type": "list",
+      "count": 11
+    }
+  },
+  "required_goods": [
+    {
+      "id": 1101,
+      "name": "大老闆海苔捲",
+      "cost": 6,
+      "price": 12,
+      "base_margin": 6
+    },
+    {
+      "id": 1102,
+      "name": "枝仔冰冰棒",
+      "cost": 9,
+      "price": 15,
+      "base_margin": 6
+    },
+    {
+      "id": 1103,
+      "name": "魚肝油",
+      "cost": 20,
+      "price": 28,
+      "base_margin": 8
+    },
+    {
+      "id": 1104,
+      "name": "貝新奶瓶",
+      "cost": 19,
+      "price": 27,
+      "base_margin": 8
+    },
+    {
+      "id": 1106,
+      "name": "暖暖貼",
+      "cost": 17,
+      "price": 25,
+      "base_margin": 8
+    },
+    {
+      "id": 1109,
+      "name": "黑熊汽水",
+      "cost": 8,
+      "price": 15,
+      "base_margin": 7
+    },
+    {
+      "id": 1116,
+      "name": "SKR洗面奶",
+      "cost": 14,
+      "price": 27,
+      "base_margin": 13
+    },
+    {
+      "id": 1201,
+      "name": "鹵蛋超人貼紙",
+      "cost": 4,
+      "price": 8,
+      "base_margin": 4
+    },
+    {
+      "id": 1202,
+      "name": "雙星四驅車",
+      "cost": 8,
+      "price": 13,
+      "base_margin": 5
+    }
+  ]
+}

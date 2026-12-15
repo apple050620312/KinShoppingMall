@@ -2,9 +2,9 @@
 
 **Baseline: 1.3 / 4096.** This is an expanded development handoff, not a new game version. Start with `AGENTS.md` and the original Traditional Chinese `00_READ_ME_FIRST.md`. All files needed to reproduce the archived release and its tests are here, except standard language runtimes/dependencies. No prior chat or network game service is required.
 
-## Private GitHub distribution
+## GitHub distribution
 
-The owner authorized a private GitHub repository for project documentation and a GitHub Release asset for each verified formal APK version. The repository is a documentation mirror, **not** the complete offline preservation backup: game source, signing material, personal saves, the original commercial APK, the immutable baseline, game engine/config and other archived binaries remain local. Rebuilding or running tests therefore requires the separately retained complete private development backup. Never upload game source, the signing key, password, personal saves, sensitive logs or complete backup without explicit authorization.
+The owner authorized a public GitHub repository for project source and documentation, and a GitHub Release asset for each verified formal APK version. The repository is **not** the complete offline preservation backup: signing material, personal saves, the original commercial APK, the immutable baseline and other archived binaries remain local. Rebuilding or running the complete regression suite therefore requires the separately retained complete private development backup. Never upload the signing key, password, personal saves, sensitive logs or complete backup.
 
 ## Quick start (local Codex)
 

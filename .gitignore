@@ -3,11 +3,6 @@ signing/
 personal_history/
 private_baseline/
 private_validation/
-current/fresh.json
-current/
-tools/
-history/
-handoff/reference_1.1/
 MANIFEST.sha256
 history/maintenance_catalog.json
 apks/
@@ -15,8 +10,6 @@ history/apk_deltas/
 history/extracted_patches/
 history/maintenance_archives/
 history/work_notes/
-current/engine/
-current/classes.dex
 *.apk
 *.p12
 *.pfx

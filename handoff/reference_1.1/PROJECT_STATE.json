@@ -1,0 +1,69 @@
+{
+  "project": "Kin Shopping Mall / 全家百貨物語 offline preservation",
+  "release": "1.1",
+  "version_name": "208.4077-offline-v1.1.0",
+  "version_code": 4094,
+  "package": "local.kin.shoppingmall.a11v1",
+  "original_package": "com.funnywo.yhstore",
+  "latest_apk": "apks/KinShoppingMall_1.1.apk",
+  "latest_apk_sha256": "e828022a2f0da070d7c6c54a3ca7aa7c5f6fb5f7800dd159f5c0100d33ad161d",
+  "certificate_sha256": "bc229cb5ffaab1d23a9530027d2bce5e2606df3ffd2cc7e1ed6fb0c05e3b81a5",
+  "signing_alias": "kin11",
+  "signing_key": "signing/kin11.p12",
+  "signing_password_file": "signing/signing_password.txt",
+  "source": "current/offline_release11.js",
+  "assembly": "current/assemble_release11.py",
+  "base_apk_version": "1.0",
+  "native_source": "current/build_dex_beta2.py",
+  "native_base_version": "Beta1",
+  "build_command": "python tools/rebuild.py --tests --output ../KinShoppingMall_1.1_rebuilt.apk",
+  "save_format": "kin-offline-save-1",
+  "packed_format": "kin-offline-packed-1",
+  "max_wire_bytes": 4194304,
+  "max_decoded_bytes": 16777216,
+  "historical_test_save": "personal_history/KinShoppingMall_1.1_Import_Day90.json",
+  "historical_test_save_sha256": "21c0d9278dbd6b4acf7480dae6d9aa71122b49eafb438d7083dd2ee38c2970be",
+  "tests": {
+    "engine_integrated": 163,
+    "codec": 27,
+    "core": 12,
+    "native_dex_interpreter": 28,
+    "total": 230,
+    "static_route_inventory": 73,
+    "android_device_verified": false
+  },
+  "policy": [
+    "No real billing or remote service dependency",
+    "Original art, sound, engine, native UI where possible",
+    "Saves external and not embedded in APK",
+    "Retain original game balance; existing first-charge eligibility honored without charging again; no invented missing official rewards",
+    "Use same signing certificate and package for future updates",
+    "New versions must migrate and preserve existing valid saves; do not reset on failure"
+  ],
+  "known_limits": [
+    "Actual Android 16/ART, SAF, UI and IndexedDB not device-verified",
+    "Native animated replay launcher implemented, visual playback not device-verified",
+    "Friend visits remain read-only data page, not walkable native scene",
+    "Only historical login gift with complete data restored",
+    "Missing original pack 6002 remains disabled",
+    "No gameplay speedup yet",
+    "Compression-dependent 4 MiB wire bound; WebView physical quota remains device-dependent",
+    "Full mainline and all server routes not exhaustively tested"
+  ],
+  "release_notes": "RELEASE_1.1.md",
+  "first_charge": {
+    "event_id": 0,
+    "schedule_id": 1000,
+    "reward_id": 1,
+    "threshold_redeemed_diamonds": 60,
+    "reward_ids": [
+      5502,
+      676,
+      1922
+    ],
+    "claim_state": "kinAssist.shop.firstGift11",
+    "mail_id": "first-charge-1000-1",
+    "distinct_from": "rechargeReward",
+    "legacy_eligible": true
+  }
+}
