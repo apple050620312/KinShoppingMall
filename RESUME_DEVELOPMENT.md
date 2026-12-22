@@ -1,11 +1,12 @@
-# 接續開發交接（1.7）
+# 接續開發交接（1.8）
 
-目前基線為 1.7／4100；快進員工自動晉升、最低可接受薪資及離職保護見 `RELEASE_1.7.md`。`current/offline_release17.js` 由 `current/assemble_release17.py`、`current/staff_guard17.js` 與精確 1.6 APK 組裝；`python tools/rebuild17.py --tests --output ../KinShoppingMall_1.7_rebuilt.apk` 為本版重建入口。以下既有版本內容保留作歷史參考。
+目前基線為 1.8／4101；營業中幀數改善見 `RELEASE_1.8.md`。`current/offline_release18.js` 由 `current/assemble_release18.py`、`current/frame_perf18.js` 與精確 1.7 APK 組裝；`python tools/rebuild18.py --tests --output ../KinShoppingMall_1.8_rebuilt.apk` 為本版重建入口。以下既有版本內容保留作歷史參考。
 
 ## 基線與架構
-本版繼承 A9.1 原生商城／JSON 遷移、A10 經營券與歷史備份、A11 智慧經營、Beta1 結算與救援、Beta2 SAF／統計／安保、Beta3 離線生態。Alpha11 因舊金鑰遺失改套件後，Beta1 至 1.7 始終沿用同一金鑰。不要換套件／金鑰。原版編譯後 Egret JavaScript 與設定保留於 `current/engine/`，實際原始圖像音效等在 APK 中；`offline_release17.js` 是目前全部離線邏輯，歷代組裝程式保留供回歸比對。原生 DEX 由 `build_dex_beta2.py` 從 Beta1 DEX 增量組裝，1.7 未修改 native bridge。原始 Java/TypeScript 工程未取得。
+本版繼承 A9.1 原生商城／JSON 遷移、A10 經營券與歷史備份、A11 智慧經營、Beta1 結算與救援、Beta2 SAF／統計／安保、Beta3 離線生態。Alpha11 因舊金鑰遺失改套件後，Beta1 至 1.8 始終沿用同一金鑰。不要換套件／金鑰。原版編譯後 Egret JavaScript 與設定保留於 `current/engine/`，實際原始圖像音效等在 APK 中；`offline_release18.js` 是目前全部離線邏輯，歷代組裝程式保留供回歸比對。原生 DEX 由 `build_dex_beta2.py` 從 Beta1 DEX 增量組裝，1.8 未修改 native bridge。原始 Java/TypeScript 工程未取得。
 
 ## 本版已完成
+- 1.8：線上時長倒數只在存檔變動時解析一次；合併相鄰且貼圖、色彩參數相同的繪製，像素不變。不調整遊戲速度或數值。詳見 RELEASE_1.8.md。
 - 1.7：依原版員工經驗及特殊狀態使用晉升操作；薪資不足時提高到原版非負心情區間的最低整數，不降薪；保留玩家待處理操作。低心情離職或重播不一致時整日不提交。詳見 RELEASE_1.7.md。
 - 1.3：移除全部 1.2 倍速 hook，新增精確模擬快進，透過原版結算引擎逐日提交，保持正常經營點和原版數值。詳見 RELEASE_1.3.md。
 - 1.1：恢復真正首充大禮，原生商城卡與永久郵件共用領取憑據。詳見 RELEASE_1.1.md。
@@ -16,8 +17,8 @@
 - 163 項既有引擎整合測試、31 項快進驗證、27 項 codec、12 項核心、28 項原生 DEX 模擬（總計261項）；73條靜態服務路徑盤點，不是73項全流程通過。
 
 ## 迭代流程
-1. 保留此封存不修改，先驗證 `MANIFEST.sha256`，還原歷史 APK／1.7。開始前匯出使用者最新存檔；舊第90天僅測試資料。
-2. 新版本以最新實際 APK 及 `current/offline_release17.js` 為基底，增加版本專用 patch assembly。不要重套歷代所有差異，避免重複 hook。新版本須調整基底驗證、版本碼與相同簽章，不能直接將歷史建置器當通用版本升級器。
+1. 保留此封存不修改，先驗證 `MANIFEST.sha256`，還原歷史 APK／1.8。開始前匯出使用者最新存檔；舊第90天僅測試資料。
+2. 新版本以最新實際 APK 及 `current/offline_release18.js` 為基底，增加版本專用 patch assembly。不要重套歷代所有差異，避免重複 hook。新版本須調整基底驗證、版本碼與相同簽章，不能直接將歷史建置器當通用版本升級器。
 3. 保留原版 UI、配置、玩法及既有購買權益；合理模擬資料要明確區分官方原始設定，缺獎品表不可臆造。無真實帳戶、付款與外部遊戲伺服器。
 4. 執行現有測試並增列故障／遷移測試；測試複製存檔，不在玩家唯一進度上做實驗。新 APK 驗證 CRC、V1/V2、簽名、資源對齊、無個人種子、Manifest/DEX/JS 差異；APK 中不得嵌入個人進度。
 5. 真機測試與模擬分開記錄。交付新版 APK、獨立可匯入 JSON（若僅有歷史進度，清楚標示）、新的完整封存。更新 PROJECT_STATE、manifest、歷史目錄和 README，重新解壓驗證重建；不要依賴舊聊天暫存路徑。

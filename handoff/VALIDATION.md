@@ -1,5 +1,11 @@
 # Handoff verification (2026-12-15)
 
+## 1.8 update
+
+Version 1.8 was assembled from the exact 1.7 APK and built with the existing certificate; the builder checked V1/V2, package, version, CRC, alignment and that only the manifest and offline JS changed. `tools/test_release18.py` passed the prior suites plus 23 frame-performance checks, which fail against the 1.7 source as intended.
+
+The game extracted from the APKs was run in desktop Chrome 159 (Radeon RX Vega, 4x CPU throttling) on disposable save copies. Single 10-second samples: 20.9 to 43.5 fps on a large (about 414 KB) save at opening, 39.3 to 50.4 fps on the Day90 fixture at a busy hour. Sixteen frozen frames rendered with stock and merged batching had zero differing bytes. These are not Android results: SDK tools, emulator, WebView, upgrade and handset frame rate remain unverified.
+
 ## 1.7 update
 
 The exact 1.6 APK and source were independently rebuilt and the complete 1.6 regression runner passed before this change. Version 1.7 was assembled from that exact APK and built with the existing certificate. The builder checked V1/V2 signatures, package and version, CRC, alignment and only the intended manifest and offline JS differences. `tools/test_release17.py` passed the prior suites plus 33 original-engine staff assertions, including an actual low-mood departure, native automatic operations, integer salary thresholds, multiple employees, pending player actions, restricted states, exception cleanup, rollback and a deliberately mismatched replay. Test inputs are disposable copies of a historical fixture, not the owner's current phone save.
